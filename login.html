@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - DIGIBARANGAY</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./home.html">
+        <img src="./logo_zed.png" alt="DIGIBARANGAY logo" class="brand-logo" />
+        <span class="brand-text">DIGIBARANGAY</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container form-section">
+      <h1>Resident Portal Login</h1>
+      <form id="loginForm" novalidate>
+        <label>Username or Email
+          <input name="user" type="text" placeholder="JaneD or JaneDelacruz@gmail.com" required />
+        </label>
+        <label>Password
+          <input name="password" type="password" required />
+        </label>
+        <label class="inline"><input type="checkbox" id="remember" /> Remember me</label>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">LOGIN</button>
+          <a class="btn" href="./register.html">Don't have an account? REGISTER HERE</a>
+        </div>
+        <p class="muted"><a href="#">Forgot password</a> • <a href="./home.html">BACK</a></p>
+        <p class="muted">Security reminder: Do not share your login credentials.</p>
+      </form>
+    </section>
+  </main>
+
+  <script src="./form.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
